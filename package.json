@@ -1,0 +1,13 @@
+{
+  "name": "lesson-emailer",
+  "version": "1.0.0",
+  "description": "Email Calendly lesson attendees for a given date",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
